@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <h2>Shopping Cart</h2>
+        <div class="container">
+            <input type="text" id="name" placeholder="Name of Item">
+            <input type="text" id="price" placeholder="Price of Item">
+            <input type="text" id="quantity" placeholder="Quantity of Item">
+
+            <button id="addItem">Add Item</button>
+        </div>
+        <div class="cart">
+            <h2>Cart</h2>
+            <ul id="cartList"></ul>
+            <h2>Total: $<span id="total">0</span></h2>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
